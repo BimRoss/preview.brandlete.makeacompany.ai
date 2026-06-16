@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /
+
+Sitemap: https://preview.brandlete.makeacompany.ai/sitemap.xml
